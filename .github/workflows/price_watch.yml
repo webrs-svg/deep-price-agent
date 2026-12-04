@@ -1,9 +1,10 @@
 name: 24/7 Deep Price, Deals & Multi-Hop Flight Watch
 
 on:
-  # Runs automatically every 6 hours in the cloud (even when your PC is turned off)
-  schedule:
-    - cron: "0 */6 * * *"
+  # Scheduled cloud search disabled to stop automated failure emails.
+  # Uncomment to re-enable 6-hourly runs:
+  # schedule:
+  #   - cron: "0 */6 * * *"
 
   # Allows triggering an immediate deep research run from GitHub Mobile or browser
   workflow_dispatch:
